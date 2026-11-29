@@ -30,7 +30,7 @@
     @keyframes blink { 50% { opacity: 0; } }
 
     .name { animation: settle 1.4s ease-out both; }
-    @keyframes settle { from { opacity: 0; letter-spacing: 30px; } to { opacity: 1; letter-spacing: 10px; } }
+    @keyframes settle { from { letter-spacing: 22px; } to { letter-spacing: 10px; } }
 
     .g1 { animation: g1 4s infinite; mix-blend-mode: screen; }
     .g2 { animation: g2 4s infinite; mix-blend-mode: screen; }
@@ -49,12 +49,13 @@
       95% { opacity: 0; }
     }
 
-    .role { opacity: 0; clip-path: inset(0 100% 0 0); }
+    .r2, .r3 { opacity: 0; }
     .r1 { animation: r1 12s infinite; }
     .r2 { animation: r2 12s infinite; }
     .r3 { animation: r3 12s infinite; }
     @keyframes r1 {
-      0% { opacity: 1; clip-path: inset(0 100% 0 0); }
+      0% { opacity: 1; clip-path: inset(0 0 0 0); }
+      0.1% { clip-path: inset(0 100% 0 0); }
       12% { clip-path: inset(0 0 0 0); }
       30% { opacity: 1; clip-path: inset(0 0 0 0); }
       33.3%, 100% { opacity: 0; clip-path: inset(0 0 0 0); }
