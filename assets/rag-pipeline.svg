@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" width="1000" height="400" role="img" aria-label="Multi-tenant RAG pipeline with Langfuse tracing and an eval gate">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".035"/></pattern>
+    <linearGradient id="beam" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee" stop-opacity="0"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+  </defs>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .flow { stroke-dasharray: 3 9; animation: flow 1s linear infinite; }
+    @keyframes flow { to { stroke-dashoffset: -24; } }
+    .packet { animation: packet 6.0s linear infinite; }
+    .packet.p2 { animation-delay: -3.0s; }
+    @keyframes packet { from { transform: translateX(0); } to { transform: translateX(780px); } }
+    @keyframes hit { 0% { opacity: 0; } 4% { opacity: 1; } 18% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes span { 0% { opacity: 0; transform: translateY(0); } 3% { opacity: 1; } 22% { opacity: 1; transform: translateY(78.0px); } 26%, 100% { opacity: 0; transform: translateY(78.0px); } }
+    .h0{opacity:0;animation:hit 6.0s infinite;animation-delay:0.00s}.s0{opacity:0;animation:span 6.0s infinite;animation-delay:0.30s}.h1{opacity:0;animation:hit 6.0s infinite;animation-delay:1.20s}.s1{opacity:0;animation:span 6.0s infinite;animation-delay:1.50s}.h2{opacity:0;animation:hit 6.0s infinite;animation-delay:2.40s}.s2{opacity:0;animation:span 6.0s infinite;animation-delay:2.70s}.h3{opacity:0;animation:hit 6.0s infinite;animation-delay:3.60s}.s3{opacity:0;animation:span 6.0s infinite;animation-delay:3.90s}.h4{opacity:0;animation:hit 6.0s infinite;animation-delay:4.80s}.s4{opacity:0;animation:span 6.0s infinite;animation-delay:5.10s}
+    .spin, .spin-slow { transform-box: fill-box; transform-origin: center; }
+    .spin { animation: spin 4s linear infinite; }
+    .spin-slow { animation: spin 3s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .db { animation: bob 2.4s ease-in-out infinite; }
+    .d1 { animation-delay: .3s; } .d2 { animation-delay: .6s; }
+    @keyframes bob { 50% { transform: translateY(-3px); } }
+    .gate { animation: gate 6.0s infinite; animation-delay: 4.00s; }
+    @keyframes gate { 0%, 100% { fill: #64748b; } 6%, 30% { fill: #4ade80; } 40% { fill: #64748b; } }
+    .bus { animation: flow 2s linear infinite; stroke-dasharray: 6 6; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+
+  <rect x=".5" y=".5" width="999" height="399" rx="14" fill="#030303" stroke="#fff" stroke-opacity=".08"/>
+  <rect x="1" y="1" width="998" height="398" rx="14" fill="url(#grid)"/>
+
+  <g class="mono">
+    <text x="36" y="48" font-size="13" fill="#22d3ee" letter-spacing="3">HOW I SHIP AI TO THE FIELD</text>
+    <text x="964" y="48" font-size="12" fill="#64748b" text-anchor="end" letter-spacing="1">multi-tenant RAG · new client onboarded in ~2 days</text>
+
+    <line x1="110" y1="170" x2="890" y2="170" stroke="#22d3ee" stroke-opacity=".5" stroke-width="2" class="flow"/>
+    <g>
+      <rect class="packet" x="82" y="168" width="28" height="4" rx="2" fill="url(#beam)"/>
+      <rect class="packet p2" x="82" y="168" width="28" height="4" rx="2" fill="url(#beam)"/>
+    </g>
+
+    <g class="node n0">
+      <rect x="35.0" y="118.0" width="150" height="104" rx="10" fill="#070b0f" stroke="#22d3ee" stroke-opacity=".28"/>
+      <rect class="hit h0" x="35.0" y="118.0" width="150" height="104" rx="10" fill="none" stroke="#22d3ee" stroke-width="1.5"/>
+      <rect x="96" y="136.0" width="18" height="22" rx="2" fill="#05161a" stroke="#22d3ee" stroke-opacity="0.4"/><rect x="103" y="140.0" width="18" height="22" rx="2" fill="#05161a" stroke="#22d3ee" stroke-opacity="0.7"/><rect x="110" y="144.0" width="18" height="22" rx="2" fill="#05161a" stroke="#22d3ee" stroke-opacity="1.0"/>
+      <text x="110" y="180.0" text-anchor="middle" font-size="12" font-weight="700" fill="#e2e8f0" letter-spacing="1.5">SOURCES</text>
+      <text x="110" y="197.0" text-anchor="middle" font-size="11" fill="#64748b">SOPs · manuals</text>
+      <text x="110" y="211.0" text-anchor="middle" font-size="11" fill="#64748b">incident logs</text>
+    </g><line x1="110" y1="222.0" x2="110" y2="306" stroke="#334155" stroke-dasharray="2 4"/><circle class="span s0" cx="110" cy="226.0" r="2.5" fill="#a78bfa"/><g class="node n1">
+      <rect x="230.0" y="118.0" width="150" height="104" rx="10" fill="#070b0f" stroke="#22d3ee" stroke-opacity=".28"/>
+      <rect class="hit h1" x="230.0" y="118.0" width="150" height="104" rx="10" fill="none" stroke="#22d3ee" stroke-width="1.5"/>
+      <g transform="translate(305 148.0)"><g class="spin"><circle r="11" fill="none" stroke="#22d3ee" stroke-width="5" stroke-dasharray="4 3.2"/><circle r="5" fill="#05161a" stroke="#22d3ee"/></g></g>
+      <text x="305" y="180.0" text-anchor="middle" font-size="12" font-weight="700" fill="#e2e8f0" letter-spacing="1.5">INGEST</text>
+      <text x="305" y="197.0" text-anchor="middle" font-size="11" fill="#64748b">chunk · embed</text>
+      <text x="305" y="211.0" text-anchor="middle" font-size="11" fill="#64748b">tag by tenant</text>
+    </g><line x1="305" y1="222.0" x2="305" y2="306" stroke="#334155" stroke-dasharray="2 4"/><circle class="span s1" cx="305" cy="226.0" r="2.5" fill="#a78bfa"/><g class="node n2">
+      <rect x="425.0" y="118.0" width="150" height="104" rx="10" fill="#070b0f" stroke="#22d3ee" stroke-opacity=".28"/>
+      <rect class="hit h2" x="425.0" y="118.0" width="150" height="104" rx="10" fill="none" stroke="#22d3ee" stroke-width="1.5"/>
+      <g class="db d0"><path d="M470 139.0v18a8 3 0 0 0 16 0v-18" fill="#05161a" stroke="#22d3ee"/><ellipse cx="478" cy="139.0" rx="8" ry="3" fill="#05161a" stroke="#22d3ee"/><text x="478" y="153.0" text-anchor="middle" font-size="9" fill="#94a3b8">A</text></g><g class="db d1"><path d="M492 139.0v18a8 3 0 0 0 16 0v-18" fill="#05161a" stroke="#22d3ee"/><ellipse cx="500" cy="139.0" rx="8" ry="3" fill="#05161a" stroke="#22d3ee"/><text x="500" y="153.0" text-anchor="middle" font-size="9" fill="#94a3b8">B</text></g><g class="db d2"><path d="M514 139.0v18a8 3 0 0 0 16 0v-18" fill="#05161a" stroke="#22d3ee"/><ellipse cx="522" cy="139.0" rx="8" ry="3" fill="#05161a" stroke="#22d3ee"/><text x="522" y="153.0" text-anchor="middle" font-size="9" fill="#94a3b8">C</text></g>
+      <text x="500" y="180.0" text-anchor="middle" font-size="12" font-weight="700" fill="#e2e8f0" letter-spacing="1.5">VECTOR INDEX</text>
+      <text x="500" y="197.0" text-anchor="middle" font-size="11" fill="#64748b">isolated per</text>
+      <text x="500" y="211.0" text-anchor="middle" font-size="11" fill="#64748b">client tenant</text>
+    </g><line x1="500" y1="222.0" x2="500" y2="306" stroke="#334155" stroke-dasharray="2 4"/><circle class="span s2" cx="500" cy="226.0" r="2.5" fill="#a78bfa"/><g class="node n3">
+      <rect x="620.0" y="118.0" width="150" height="104" rx="10" fill="#070b0f" stroke="#22d3ee" stroke-opacity=".28"/>
+      <rect class="hit h3" x="620.0" y="118.0" width="150" height="104" rx="10" fill="none" stroke="#22d3ee" stroke-width="1.5"/>
+      <g transform="translate(695 148.0)"><g class="spin-slow"><circle r="13" fill="none" stroke="none"/><path d="M-11 0a11 11 0 1 1 3.2 7.8" fill="none" stroke="#22d3ee" stroke-width="2"/><path d="M-11 9l3.2-1.2-1-3.4" fill="none" stroke="#22d3ee" stroke-width="2"/></g></g>
+      <text x="695" y="180.0" text-anchor="middle" font-size="12" font-weight="700" fill="#e2e8f0" letter-spacing="1.5">LANGGRAPH</text>
+      <text x="695" y="197.0" text-anchor="middle" font-size="11" fill="#64748b">retrieve → reason</text>
+      <text x="695" y="211.0" text-anchor="middle" font-size="11" fill="#64748b">→ cite</text>
+    </g><line x1="695" y1="222.0" x2="695" y2="306" stroke="#334155" stroke-dasharray="2 4"/><circle class="span s3" cx="695" cy="226.0" r="2.5" fill="#a78bfa"/><g class="node n4">
+      <rect x="815.0" y="118.0" width="150" height="104" rx="10" fill="#070b0f" stroke="#22d3ee" stroke-opacity=".28"/>
+      <rect class="hit h4" x="815.0" y="118.0" width="150" height="104" rx="10" fill="none" stroke="#22d3ee" stroke-width="1.5"/>
+      <circle cx="890" cy="142.0" r="6" fill="#05161a" stroke="#22d3ee"/><path d="M879 160.0a11 9 0 0 1 22 0" fill="#05161a" stroke="#22d3ee"/>
+      <text x="890" y="180.0" text-anchor="middle" font-size="12" font-weight="700" fill="#e2e8f0" letter-spacing="1.5">OPERATOR</text>
+      <text x="890" y="197.0" text-anchor="middle" font-size="11" fill="#64748b">answer + sources</text>
+      <text x="890" y="211.0" text-anchor="middle" font-size="11" fill="#64748b">web · mobile</text>
+    </g><line x1="890" y1="222.0" x2="890" y2="306" stroke="#334155" stroke-dasharray="2 4"/><circle class="span s4" cx="890" cy="226.0" r="2.5" fill="#a78bfa"/>
+
+    <line x1="70" y1="306" x2="930" y2="306" stroke="#a78bfa" stroke-opacity=".55" stroke-width="2" class="bus"/>
+    <text x="70" y="332" font-size="12" fill="#a78bfa" letter-spacing="1.5">LANGFUSE TRACES</text>
+    <text x="214" y="332" font-size="12" fill="#64748b">latency · cost · retrieval quality · per tenant</text>
+
+    <g transform="translate(724 318)">
+      <rect width="206" height="26" rx="13" fill="#070b0f" stroke="#334155"/>
+      <circle class="gate" cx="16" cy="13" r="5" fill="#64748b"/>
+      <text x="30" y="17" font-size="11" fill="#94a3b8">EVAL GATE · 150+ questions</text>
+    </g>
+
+    <text x="36" y="376" font-size="11" fill="#475569" letter-spacing="1.5">FASTAPI · LANGGRAPH · LANGFUSE · DOCKER · AWS</text>
+  </g>
+</svg>
